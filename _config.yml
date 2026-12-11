@@ -9,6 +9,7 @@ author: "Jay"
 kramdown:
   input: GFM
 permalink: /:year/:month/:day/:title/
+timezone: Asia/Shanghai
 
 # Third-party services
 # just leave empty to disable it
